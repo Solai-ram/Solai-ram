@@ -16,8 +16,8 @@ Building AI-native healthcare platforms, Rust clinical systems, enterprise HRMS 
 
 ### What I Build
 
-- **AI-Native Healthcare & Clinical Platforms** — Hospital Operating Systems in Rust (`SentaFlow`), multi-tenant clinic SaaS (`sphearpro`), offline-first diagnostic lab billing (`medilab`), and multilingual patient/employee feedback & ticket management portals (`EFS`).
-- **Enterprise & Workforce Suites** — HRMS dashboards with biometric attendance tracking, employee directories, and payroll workflows (`mapims-hrms`), plus WhatsApp Business API admin tooling (`waha`).
+- **AI-Native Healthcare & Clinical Platforms** — Hospital Operating Systems in Rust (`SentaFlow`), multi-tenant clinic SaaS (`sphearpro`), and offline-first diagnostic lab billing (`medilab`).
+- **Enterprise & Integration Tooling** — WhatsApp Business API admin portal (`waha`) and full-stack operational workflows.
 - **Interactive 3D & Web Experiences** — Smooth WebGL / Three.js interfaces with React Three Fiber, GSAP, and Next.js (`ponds`, `solarx`).
 
 ---
@@ -44,8 +44,6 @@ Building AI-native healthcare platforms, Rust clinical systems, enterprise HRMS 
 | [**SentaFlow**](https://github.com/Solai-ram/SentaFlow) | AI-native Rust Hospital OS with Calm Swiss Clinical UI, PostgreSQL 17 Row-Level Security, and Docker deployment | Rust, React, PostgreSQL, Docker |
 | [**sphearpro**](https://github.com/Solai-ram/sphearpro) | **MediOne (HIS-Lite)** — Multi-tenant clinic SaaS for consultations, recurring therapy, billing, and inventory | TypeScript, NestJS, React, Prisma, Docker |
 | [**medilab**](https://github.com/Solai-ram/medilab) | **MediLab** — Offline-first diagnostic lab billing desktop app with a Fastify/PostgreSQL license server & Next.js admin portal | TypeScript, Next.js, Fastify, PostgreSQL, SQLite |
-| [**EFS**](https://github.com/Solai-ram/EFS) | Feedback & Ticket Management System with multilingual UI and role-scoped HR analytics | TypeScript, React, MUI, Express, Docker |
-| [**mapims-hrms**](https://github.com/Solai-ram/mapims-hrms) | Enterprise HRMS portal featuring biometric attendance lookup, leave workflows, and payroll slips | JavaScript, Python, Firebase |
 | [**ponds**](https://github.com/Solai-ram/ponds) | **The Virtual Boutique** — Immersive 3D shopping experience | TypeScript, Next.js 15, React Three Fiber, GSAP, Zustand |
 | [**solarx**](https://github.com/Solai-ram/solarx) | Interactive 3D web & globe showcase | JavaScript, React, Three.js, Globe.gl, GSAP |
 
